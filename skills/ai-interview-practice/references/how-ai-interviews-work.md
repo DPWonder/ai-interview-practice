@@ -18,8 +18,14 @@ recruiter which one you will get:
   choices when the requirements change.
 - **Recorded answers to fixed questions.** Nobody follows up, so each answer has to carry its own
   context and its own result.
+- **A short first screen.** A few questions about your experience, whether you can take the job and the
+  hours, and sometimes one on a skill.
 
-Whatever the format, developer questions keep coming back to the same themes: something you built
+For customer service, warehouse, care, office and sales jobs the questions keep coming back to a hard
+day and what came first; an upset or worried person; a mistake, yours or one you caught; a rule or a
+limit you could not change; something unsafe; and whom you told.
+
+Developer questions keep coming back to these themes: something you built
 or owned and what made it hard; a bug, outage or failed release from the first sign to the fix; a
 trade-off between speed, reliability, cost and how easy the code is to change; how a system grew;
 testing and review when the deadline is close; explaining a technical risk to someone who is not
@@ -33,7 +39,7 @@ chose, so pick cases you know well enough to answer "why" three times.
 Most interviews look for the same signals a careful interviewer would:
 
 - **A specific case.** One project, one incident, one decision, with enough context to place it:
-  the product, the scale, the size of the team.
+  the product, the scale, the size of the team; or the shift, the place, the size of the order.
 - **Your own part.** What you did, said with "I", kept apart from what the team did.
 - **Reasoning.** Why you chose it, what else you considered, and what risk you were guarding
   against.
@@ -45,8 +51,8 @@ results told as yours, and a textbook definition where the question asked about 
 
 ## What "evidence" means: one published example
 
-Aethel publishes how its interview is scored (https://aethel.pro/trust/ai). These rules describe
-Aethel's interview only:
+Aethel publishes on its site how its own interview is scored. These rules describe Aethel's interview
+only (read again on December 30, 2026):
 
 - Only the text of the answers is scored. Never the voice, accent, face, grammar or typing speed.
 - A quote counts as evidence only if it is the candidate's exact words, found word for word in an

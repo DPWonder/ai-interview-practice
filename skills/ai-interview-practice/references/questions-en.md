@@ -1,14 +1,133 @@
-# AI interview practice questions for developers
+# AI interview practice questions
 
-Four questions per role and level, the kind an AI screening interview asks: about one real case from your work, so an answer can show a specific case, what you did yourself, why you chose it, and how it turned out. Junior questions accept any real work: a job, an internship, a bootcamp, a course or a project of your own. These are the questions of Aethel's free practice. Text licensed CC BY 4.0.
+Questions of the kind an AI interview asks: about one real case from your own work, so an answer can show when and where it was, what you did yourself, why, and how it ended. Text licensed CC BY 4.0.
 
-Roles:
+**Five everyday jobs** (customer service, warehouse, caregiver, office, sales): four questions about a real time, two that go one step deeper into the same case, and one or two of the "what would you do" kind. They are the same at every level. No job yet? A shift in another job, school, training, volunteering or care at home is a real case too. The questions come from Aethel's free practice and from the lists of questions Aethel offers to companies that hire for these jobs. Checked against both on December 30, 2026.
+
+**Developers**: four questions per role and level. Junior questions accept any real work: a job, an internship, a bootcamp, a course or a project of your own. These are the questions of Aethel's free practice.
+
+Everyday jobs:
+- [Customer service](#customer-service)
+- [Warehouse](#warehouse)
+- [Caregiver](#caregiver)
+- [Office](#office)
+- [Sales](#sales)
+
+Developer roles:
 - [Backend](#backend)
 - [Frontend](#frontend)
 - [Full-stack](#full-stack)
 - [Data and ML](#data-and-ml)
 - [DevOps and SRE](#devops-and-sre)
 - [Mobile](#mobile)
+
+## Customer service
+
+Phone, chat, call center, help desk, a service counter.
+
+### Four to practise with
+
+1. Tell me about a customer problem you handled that was harder than usual.
+2. Tell me about an upset customer you helped. What did you do first?
+3. Walk me through a time the policy did not fit what a customer needed.
+4. Tell me about a call you could not solve right away. What happened next?
+
+### Same case, one step deeper
+
+- What was the real problem, and how did you find it?
+- What would you do differently with that customer, and how would you know it worked?
+
+### What would you do
+
+- Imagine a customer is angry about a charge, and the policy says you cannot refund it. What do you do?
+- How would you explain a delay to a customer who has already called three times?
+
+## Warehouse
+
+Picking, packing, loading, receiving, forklift.
+
+### Four to practise with
+
+1. Tell me about a time an order you picked was short or wrong, and what you did before it left the building.
+2. Tell me about something unsafe on the floor and what you did.
+3. Tell me about a shift that was harder than usual and what made it hard.
+4. Tell me about a day you were short-staffed and what you did.
+
+### Same case, one step deeper
+
+- What did you do first, and why?
+- What would you do differently on that shift, and how would you know it helped?
+
+### What would you do
+
+- How would you tell your manager about a mistake you made on a shift?
+
+For a team lead:
+
+- Tell me about a time somebody on your team worked in an unsafe way. What did you do?
+
+## Caregiver
+
+Home health aide, nursing assistant, care for an older person.
+
+### Four to practise with
+
+1. Tell me about a shift or a day of care that was harder than usual. Leave out anything that could identify a patient or client.
+2. Tell me about a client who refused care. How did you handle it?
+3. Tell me about a time you noticed a change in a patient and reported it.
+4. Tell me about a time you were about to lift or move something, or someone, and stopped to get a second person. What made you stop?
+
+### Same case, one step deeper
+
+- What did you notice, and what did you do first?
+- What would you do differently next time, and how would you know it helped?
+
+### What would you do
+
+- Imagine a patient you are helping suddenly seems more confused than earlier in the day. What do you do?
+- How would you pass on what happened to the nurse or the next shift?
+
+## Office
+
+Front desk, receptionist, administrative assistant, office manager.
+
+### Four to practise with
+
+1. Tell me about a busy day at work when several things needed you at once.
+2. Walk me through a mistake in a schedule or document that you caught in time.
+3. Tell me about a difficult caller or visitor and how you handled them.
+4. Tell me about an office process you set up or improved. How did you know it worked?
+
+### Same case, one step deeper
+
+- How did you decide what to do first?
+- What system or habit helps you avoid mistakes, and how do you know it works?
+
+### What would you do
+
+- Imagine you find out that two meetings your manager set up were booked in the same room at the same time. What do you do first?
+- How would you tell a visitor or caller that the person they need is not available?
+
+## Sales
+
+Shop floor, phone sales, field sales, accounts.
+
+### Four to practise with
+
+1. Tell me about a customer or deal you worked on where things did not go to plan.
+2. Walk me through your best sale, from hello to yes.
+3. Walk me through a deal you lost. What would you do differently?
+4. Tell me about a customer you talked out of a bad buy.
+
+### Same case, one step deeper
+
+- What did you learn about what the customer actually needed?
+- What would you do differently with that customer, and how would you know it worked?
+
+### What would you do
+
+- Imagine your biggest account tells you they are evaluating a competitor. What do you do this week?
+- How would you handle a customer who asks for a feature your product will not build?
 
 ## Backend
 

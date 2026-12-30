@@ -1,6 +1,6 @@
 {
   "name": "ai-interview-practice",
-  "description": "Practise for an AI screening interview as a developer: real questions by role and level, a quick check that quotes your own words, a follow-up about your case, and what to practise next. English and Spanish.",
+  "description": "Practise for an AI interview: questions for customer service, warehouse, caregiver, office, sales and developer jobs, a quick check that quotes your own words, a follow-up about your case, and what to practise next. English and Spanish.",
   "author": {
     "name": "Aethel team",
     "url": "https://aethel.pro"
@@ -13,6 +13,10 @@
     "mock-interview",
     "ai-interview",
     "interview-practice",
+    "customer-service",
+    "warehouse",
+    "caregiver",
+    "sales",
     "developer",
     "spanish"
   ],

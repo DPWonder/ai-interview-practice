@@ -6,9 +6,9 @@
     {
       "name": "ai-interview-practice",
       "source": "./",
-      "description": "Practise for an AI screening interview as a developer, in English or Spanish, inside your own agent.",
+      "description": "Practise for an AI interview inside your own agent, in English or Spanish: customer service, warehouse, caregiver, office, sales and developer jobs.",
       "category": "career",
-      "tags": ["interview", "practice", "developer"]
+      "tags": ["interview", "practice", "job-search"]
     }
   ]
 }

@@ -1,14 +1,133 @@
-# Banco de preguntas para practicar una entrevista con IA (desarrolladores)
+# Preguntas para practicar una entrevista con IA
 
-Cuatro preguntas por rol y nivel, del tipo que hace una entrevista de selección con IA: sobre un caso real de su trabajo, para que la respuesta pueda mostrar un caso concreto, lo que hizo usted, por qué lo eligió y cómo terminó. Las preguntas de nivel junior aceptan cualquier trabajo real: un empleo, una pasantía, un bootcamp, un curso o un proyecto propio. Son las preguntas de la práctica gratuita de Aethel en español. Texto bajo licencia CC BY 4.0.
+Preguntas del tipo que hace una entrevista con IA: sobre un caso real de su propio trabajo, para que la respuesta pueda mostrar cuándo y dónde fue, qué hizo usted, por qué y cómo terminó. Texto bajo licencia CC BY 4.0.
 
-Roles:
+**Cinco trabajos de todos los días** (atención al cliente, almacén, cuidado de personas, oficina, ventas): cuatro preguntas sobre una vez real, dos que van un paso más allá en el mismo caso y una o dos del tipo "qué haría usted". Son las mismas en todos los niveles. ¿Todavía no ha tenido un empleo así? Un turno en otro trabajo, la escuela, una capacitación, un voluntariado o el cuidado de alguien en casa también son casos reales. 20 de estas 40 preguntas vienen de la práctica gratuita de Aethel en español; las demás se tradujeron del inglés para este repositorio el 30 de diciembre de 2026.
+
+**Desarrolladores**: cuatro preguntas por rol y nivel. Las de nivel junior aceptan cualquier trabajo real: un empleo, una pasantía, un bootcamp, un curso o un proyecto propio. Son las preguntas de la práctica gratuita de Aethel en español.
+
+Trabajos de todos los días:
+- [Atención al cliente](#atención-al-cliente)
+- [Almacén o bodega](#almacén-o-bodega)
+- [Cuidado de personas](#cuidado-de-personas)
+- [Oficina](#oficina)
+- [Ventas](#ventas)
+
+Roles de desarrollo:
 - [Backend](#backend)
 - [Frontend](#frontend)
 - [Full-stack](#full-stack)
 - [Datos y ML](#datos-y-ml)
 - [DevOps y SRE](#devops-y-sre)
 - [Móvil](#móvil)
+
+## Atención al cliente
+
+Teléfono, chat, call center, mesa de ayuda, un mostrador.
+
+### Cuatro para practicar
+
+1. Cuénteme de un problema de un cliente que usted atendió y que fue más difícil de lo normal.
+2. Cuénteme de un cliente molesto al que usted ayudó. ¿Qué hizo primero?
+3. Cuénteme paso a paso de una vez en que la política no servía para lo que un cliente necesitaba.
+4. Cuénteme de una llamada que no pudo resolver en el momento. ¿Qué pasó después?
+
+### El mismo caso, un paso más allá
+
+- ¿Cuál era el problema real y cómo lo descubrió?
+- ¿Qué haría diferente con ese cliente y cómo sabría que funcionó?
+
+### Qué haría usted
+
+- Imagine que un cliente está enojado por un cargo y la política dice que usted no puede reembolsarlo. ¿Qué hace?
+- ¿Cómo le explicaría un retraso a un cliente que ya llamó tres veces?
+
+## Almacén o bodega
+
+Preparar pedidos, empacar, cargar, recibir, montacargas.
+
+### Cuatro para practicar
+
+1. Cuénteme de una vez en que un pedido que usted preparó estaba incompleto o equivocado, y qué hizo antes de que saliera del edificio.
+2. Cuénteme de algo peligroso que vio en el piso de trabajo y qué hizo.
+3. Cuénteme de un turno que fue más difícil de lo normal y qué lo hizo difícil.
+4. Cuénteme de un día en que faltaba personal y qué hizo usted.
+
+### El mismo caso, un paso más allá
+
+- ¿Qué hizo primero y por qué?
+- ¿Qué haría diferente en ese turno y cómo sabría que ayudó?
+
+### Qué haría usted
+
+- ¿Cómo le diría a su gerente que usted cometió un error en un turno?
+
+Para quien dirige un equipo:
+
+- Cuénteme de una vez en que alguien de su equipo trabajó de forma peligrosa. ¿Qué hizo usted?
+
+## Cuidado de personas
+
+Salud en el hogar, auxiliar de enfermería, cuidado de una persona mayor.
+
+### Cuatro para practicar
+
+1. Cuénteme de un turno o un día de cuidado que fue más difícil de lo normal. No mencione nada que pueda identificar a un paciente o cliente.
+2. Cuénteme de un cliente que no quiso recibir el cuidado. ¿Cómo lo manejó usted?
+3. Cuénteme de una vez en que notó un cambio en un paciente y lo informó.
+4. Cuénteme de una vez en que iba a levantar o mover algo, o a alguien, y se detuvo para buscar a otra persona. ¿Qué lo hizo detenerse?
+
+### El mismo caso, un paso más allá
+
+- ¿Qué notó y qué hizo primero?
+- ¿Qué haría diferente la próxima vez y cómo sabría que ayudó?
+
+### Qué haría usted
+
+- Imagine que un paciente al que usted ayuda de repente parece más confundido que más temprano en el día. ¿Qué hace?
+- ¿Cómo le pasaría lo que ocurrió a la enfermera o al siguiente turno?
+
+## Oficina
+
+Recepción, asistente administrativa o administrativo, encargado de oficina.
+
+### Cuatro para practicar
+
+1. Cuénteme de un día con mucho trabajo en el que varias cosas requerían su atención al mismo tiempo.
+2. Cuénteme paso a paso de un error en un horario o un documento que usted descubrió a tiempo.
+3. Cuénteme de una persona difícil, por teléfono o en persona, y cómo la atendió.
+4. Cuénteme de un proceso de oficina que usted creó o mejoró. ¿Cómo supo que funcionaba?
+
+### El mismo caso, un paso más allá
+
+- ¿Cómo decidió qué hacer primero?
+- ¿Qué sistema o costumbre le ayuda a evitar errores y cómo sabe que funciona?
+
+### Qué haría usted
+
+- Imagine que descubre que dos reuniones que organizó su jefe quedaron reservadas en la misma sala a la misma hora. ¿Qué hace primero?
+- ¿Cómo le diría a un visitante, o a alguien que llama, que la persona que busca no está disponible?
+
+## Ventas
+
+En tienda, por teléfono, en la calle, cuentas de clientes.
+
+### Cuatro para practicar
+
+1. Cuénteme de un cliente o una venta en que las cosas no salieron como lo había planeado.
+2. Cuénteme paso a paso su mejor venta, desde el saludo hasta el sí.
+3. Cuénteme paso a paso de una venta que perdió. ¿Qué haría diferente?
+4. Cuénteme de un cliente al que usted le aconsejó no hacer una mala compra.
+
+### El mismo caso, un paso más allá
+
+- ¿Qué descubrió sobre lo que el cliente necesitaba en realidad?
+- ¿Qué haría diferente con ese cliente y cómo sabría que funcionó?
+
+### Qué haría usted
+
+- Imagine que su cliente más grande le dice que está evaluando a un competidor. ¿Qué hace esta semana?
+- ¿Cómo atendería a un cliente que pide algo que su producto no va a tener?
 
 ## Backend
 
